@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- TalentForge Top Rim -->
+  <path d="M4 8h24v2.5H4z" fill="#334155" rx="1.2" />
+  <!-- TalentForge Bowl Body -->
+  <path d="M6 11.5L8.5 24c.5 2.5 2.5 4 5 4h5c2.5 0 4.5-1.5 5-4L26 11.5H6z" fill="#e58917" />
+  <!-- TalentForge Core Ember -->
+  <circle cx="16" cy="18" r="3" fill="#ffffff" opacity="0.9" />
+</svg>
