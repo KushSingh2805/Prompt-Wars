@@ -1,6 +1,0 @@
-{
-  "extraPaths": ["."],
-  "include": ["src"],
-  "venvPath": ".",
-  "venv": ".venv"
-}
